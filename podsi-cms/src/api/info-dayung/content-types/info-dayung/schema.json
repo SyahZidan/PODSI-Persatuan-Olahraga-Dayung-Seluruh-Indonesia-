@@ -1,0 +1,27 @@
+{
+  "kind": "collectionType",
+  "collectionName": "info_dayungs",
+  "info": {
+    "singularName": "info-dayung",
+    "pluralName": "info-dayungs",
+    "displayName": "Info Dayung"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "nama": { "type": "string", "required": true },
+    "slug": { "type": "uid", "targetField": "nama" },
+    "jenis": { "type": "enumeration", "enum": ["Tempat Wisata", "Klub Dayung", "Penjual Alat"], "required": true },
+    "deskripsi": { "type": "text" },
+    "foto": { "type": "media", "multiple": false, "allowedTypes": ["images"] },
+    "lokasi": { "type": "string" },
+    "kota": { "type": "string" },
+    "kontak": { "type": "string" },
+    "provinsi": { "type": "string" },
+    "specialties": { "type": "json" },
+    "jamOperasional": { "type": "string" },
+    "mapsLat": { "type": "decimal" },
+    "mapsLng": { "type": "decimal" }
+  }
+}

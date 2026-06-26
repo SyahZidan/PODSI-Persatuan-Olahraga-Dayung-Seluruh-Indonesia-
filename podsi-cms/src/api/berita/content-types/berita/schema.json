@@ -1,0 +1,25 @@
+{
+  "kind": "collectionType",
+  "collectionName": "beritas",
+  "info": {
+    "singularName": "berita",
+    "pluralName": "beritas",
+    "displayName": "Berita",
+    "description": "Artikel berita PODSI"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "judul": { "type": "string", "required": true },
+    "slug": { "type": "uid", "targetField": "judul", "required": true },
+    "excerpt": { "type": "text" },
+    "konten": { "type": "richtext" },
+    "thumbnail": { "type": "media", "multiple": false, "allowedTypes": ["images"] },
+    "kategori": { "type": "enumeration", "enum": ["Nasional", "Internasional"], "required": true },
+    "subKategori": { "type": "string" },
+    "tags": { "type": "json" },
+    "tanggal": { "type": "date", "required": true },
+    "penulis": { "type": "string" }
+  }
+}

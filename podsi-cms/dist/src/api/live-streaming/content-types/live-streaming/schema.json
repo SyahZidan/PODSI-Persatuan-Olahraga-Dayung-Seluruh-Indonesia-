@@ -1,0 +1,20 @@
+{
+    "kind": "collectionType",
+    "collectionName": "live_streamings",
+    "info": {
+        "singularName": "live-streaming",
+        "pluralName": "live-streamings",
+        "displayName": "Live Streaming"
+    },
+    "options": {
+        "draftAndPublish": true
+    },
+    "attributes": {
+        "judul": { "type": "string", "required": true },
+        "youtubeUrl": { "type": "string", "required": true },
+        "tanggal": { "type": "datetime" },
+        "deskripsi": { "type": "text" },
+        "thumbnail": { "type": "media", "multiple": false, "allowedTypes": ["images"] },
+        "isLive": { "type": "boolean", "default": false }
+    }
+}

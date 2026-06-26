@@ -1,0 +1,24 @@
+{
+  "kind": "collectionType",
+  "collectionName": "hasil_lombas",
+  "info": {
+    "singularName": "hasil-lomba",
+    "pluralName": "hasil-lombas",
+    "displayName": "Hasil Lomba"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "namaEvent": { "type": "string", "required": true },
+    "slug": { "type": "uid", "targetField": "namaEvent" },
+    "tanggal": { "type": "date" },
+    "tahun": { "type": "integer" },
+    "lokasi": { "type": "string" },
+    "cabor": { "type": "enumeration", "enum": ["Rowing", "Canoe Flatwater", "Canoe Slalom", "Dragon Boat", "Stand Up Paddle", "Multi Cabor"] },
+    "kategori": { "type": "enumeration", "enum": ["Nasional", "Internasional"], "required": true },
+    "subKategori": { "type": "enumeration", "enum": ["PON", "Kejurnas", "Popnas", "Asian Games & Kejuaraan Asia", "Olimpiade & Kejuaraan Dunia", "Lainnya"] },
+    "tabelHasil": { "type": "json" },
+    "dokumen": { "type": "media", "multiple": true, "allowedTypes": ["files", "images"] }
+  }
+}

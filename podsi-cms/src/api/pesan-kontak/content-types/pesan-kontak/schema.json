@@ -1,0 +1,19 @@
+{
+  "kind": "collectionType",
+  "collectionName": "pesan_kontaks",
+  "info": {
+    "singularName": "pesan-kontak",
+    "pluralName": "pesan-kontaks",
+    "displayName": "Pesan Kontak"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "attributes": {
+    "nama": { "type": "string", "required": true },
+    "email": { "type": "email", "required": true },
+    "telepon": { "type": "string" },
+    "subjek": { "type": "string", "required": true },
+    "pesan": { "type": "text", "required": true }
+  }
+}

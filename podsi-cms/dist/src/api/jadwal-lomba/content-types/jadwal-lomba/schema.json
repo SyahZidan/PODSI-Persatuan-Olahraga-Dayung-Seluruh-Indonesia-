@@ -1,0 +1,23 @@
+{
+    "kind": "collectionType",
+    "collectionName": "jadwal_lombas",
+    "info": {
+        "singularName": "jadwal-lomba",
+        "pluralName": "jadwal-lombas",
+        "displayName": "Jadwal Lomba"
+    },
+    "options": {
+        "draftAndPublish": true
+    },
+    "attributes": {
+        "namaLomba": { "type": "string", "required": true },
+        "slug": { "type": "uid", "targetField": "namaLomba" },
+        "tanggal": { "type": "date", "required": true },
+        "tanggalSelesai": { "type": "date" },
+        "lokasi": { "type": "string" },
+        "cabor": { "type": "enumeration", "enum": ["Rowing", "Canoe Flatwater", "Canoe Slalom", "Dragon Boat", "Stand Up Paddle"], "required": true },
+        "kategori": { "type": "enumeration", "enum": ["Nasional", "Internasional"], "required": true },
+        "status": { "type": "enumeration", "enum": ["upcoming", "ongoing", "selesai"], "default": "upcoming" },
+        "level": { "type": "string" }
+    }
+}

@@ -1,0 +1,31 @@
+{
+  "kind": "collectionType",
+  "collectionName": "events",
+  "info": {
+    "singularName": "event",
+    "pluralName": "events",
+    "displayName": "Event",
+    "description": "Kegiatan umum PODSI non-kompetisi"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "nama": { "type": "string", "required": true },
+    "slug": { "type": "uid", "targetField": "nama", "required": true },
+    "deskripsi": { "type": "richtext" },
+    "ringkasan": { "type": "text" },
+    "tanggalMulai": { "type": "datetime", "required": true },
+    "tanggalSelesai": { "type": "datetime", "required": true },
+    "lokasi": { "type": "string" },
+    "thumbnail": { "type": "media", "multiple": false, "allowedTypes": ["images"] },
+    "kontakPanitia": { "type": "string" },
+    "host": { "type": "string" },
+    "fokus": { "type": "text" },
+    "targetPeserta": { "type": "text" },
+    "agenda": { "type": "json" },
+    "fasilitas": { "type": "json" },
+    "mapsLat": { "type": "decimal" },
+    "mapsLng": { "type": "decimal" }
+  }
+}

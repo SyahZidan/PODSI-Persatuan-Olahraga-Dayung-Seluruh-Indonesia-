@@ -1,0 +1,19 @@
+{
+    "kind": "collectionType",
+    "collectionName": "galeris",
+    "info": {
+        "singularName": "galeri",
+        "pluralName": "galeris",
+        "displayName": "Galeri"
+    },
+    "options": {
+        "draftAndPublish": true
+    },
+    "attributes": {
+        "judul": { "type": "string", "required": true },
+        "foto": { "type": "media", "multiple": false, "allowedTypes": ["images"] },
+        "deskripsi": { "type": "text" },
+        "tanggal": { "type": "date" },
+        "kategori": { "type": "string" }
+    }
+}

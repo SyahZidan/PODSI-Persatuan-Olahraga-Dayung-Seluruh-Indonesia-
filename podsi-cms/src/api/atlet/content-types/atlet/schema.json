@@ -1,0 +1,29 @@
+{
+  "kind": "collectionType",
+  "collectionName": "atlets",
+  "info": {
+    "singularName": "atlet",
+    "pluralName": "atlets",
+    "displayName": "Atlet"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "nama": { "type": "string", "required": true },
+    "slug": { "type": "uid", "targetField": "nama", "required": true },
+    "foto": { "type": "media", "multiple": false, "allowedTypes": ["images"] },
+    "cabor": { "type": "enumeration", "enum": ["Rowing", "Canoe Flatwater", "Canoe Slalom", "Dragon Boat", "Stand Up Paddle"], "required": true },
+    "provinsi": { "type": "string" },
+    "klub": { "type": "string" },
+    "bio": { "type": "text" },
+    "prestasi": { "type": "json" },
+    "statistik": { "type": "json" },
+    "personalBest": { "type": "json" },
+    "medali": { "type": "json" },
+    "tempatLahir": { "type": "string" },
+    "tanggalLahir": { "type": "date" },
+    "pelatih": { "type": "string" },
+    "baseCamp": { "type": "string" }
+  }
+}
